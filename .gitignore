@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+build/
+xcuserdata/
+
+# Local previews, distribution archives, and launch materials
+/design/
+/output/
+/product-hunt/
+/website/

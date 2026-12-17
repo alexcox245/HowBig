@@ -1,0 +1,427 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0823CDBF42B1B6CA13254C41 /* HowBigTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E86D329F4CF7D20EBE60B278 /* HowBigTests.swift */; };
+		11C141E0A2A0B22C3A275CD8 /* FinderFavorites.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76AC02DC24FADD71B14FC52C /* FinderFavorites.swift */; };
+		4AD820F59F9FF5271AC68CD7 /* Overlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 598315E3E53760A20639E428 /* Overlay.swift */; };
+		58A0B857586BB22FCEE1EC9A /* FinderReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0329178773231146C639C3 /* FinderReader.swift */; };
+		61C2CB3F71A42B657ED4ADB0 /* FolderSizes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C57C322507DF781D6678C449 /* FolderSizes.swift */; };
+		623590BB01B19923C007E83E /* FolderSizes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C57C322507DF781D6678C449 /* FolderSizes.swift */; };
+		91F7CE7E31D8C494D251A344 /* FolderSizeCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4526E153E2424ED7DCE61C9A /* FolderSizeCache.swift */; };
+		9A17EA0666B476E628D81662 /* FinderReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0329178773231146C639C3 /* FinderReader.swift */; };
+		9C402A31CB75CF007E86B3DA /* FinderFavorites.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76AC02DC24FADD71B14FC52C /* FinderFavorites.swift */; };
+		A2AA8F046B99A7226F38C7E7 /* FinderController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABB9CF52CE18126276FB4EEE /* FinderController.swift */; };
+		A54789B614F8046FBD7068B4 /* HowBig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D45530DF787E59642D3FE4 /* HowBig.swift */; };
+		B2EDCB2B73BBEFB4F9A5DFE1 /* FolderSizeCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4526E153E2424ED7DCE61C9A /* FolderSizeCache.swift */; };
+		D1A6938CF41541EE60ACCA37 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6735FA72D18D5FB5CCCFE38C /* Assets.xcassets */; };
+		E3B5E6D839E1B47CBD1876C5 /* Overlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 598315E3E53760A20639E428 /* Overlay.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4526E153E2424ED7DCE61C9A /* FolderSizeCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderSizeCache.swift; sourceTree = "<group>"; };
+		598315E3E53760A20639E428 /* Overlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Overlay.swift; sourceTree = "<group>"; };
+		64D45530DF787E59642D3FE4 /* HowBig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowBig.swift; sourceTree = "<group>"; };
+		6735FA72D18D5FB5CCCFE38C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		76AC02DC24FADD71B14FC52C /* FinderFavorites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderFavorites.swift; sourceTree = "<group>"; };
+		ABB9CF52CE18126276FB4EEE /* FinderController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderController.swift; sourceTree = "<group>"; };
+		C57C322507DF781D6678C449 /* FolderSizes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderSizes.swift; sourceTree = "<group>"; };
+		D75647CF3FA5F73D1D226B24 /* HowBigTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HowBigTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E2D03AF0FA1B81BFC989B1E4 /* HowBig.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HowBig.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E86D329F4CF7D20EBE60B278 /* HowBigTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowBigTests.swift; sourceTree = "<group>"; };
+		FF0329178773231146C639C3 /* FinderReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderReader.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		15F266D915072F931C8A5975 /* HowBig */ = {
+			isa = PBXGroup;
+			children = (
+				6735FA72D18D5FB5CCCFE38C /* Assets.xcassets */,
+				ABB9CF52CE18126276FB4EEE /* FinderController.swift */,
+				76AC02DC24FADD71B14FC52C /* FinderFavorites.swift */,
+				FF0329178773231146C639C3 /* FinderReader.swift */,
+				4526E153E2424ED7DCE61C9A /* FolderSizeCache.swift */,
+				C57C322507DF781D6678C449 /* FolderSizes.swift */,
+				64D45530DF787E59642D3FE4 /* HowBig.swift */,
+				598315E3E53760A20639E428 /* Overlay.swift */,
+			);
+			path = HowBig;
+			sourceTree = "<group>";
+		};
+		38D7DDBBC6F3A40F22CD8EBF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E2D03AF0FA1B81BFC989B1E4 /* HowBig.app */,
+				D75647CF3FA5F73D1D226B24 /* HowBigTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC06C3459B0E3DA4235E4023 = {
+			isa = PBXGroup;
+			children = (
+				15F266D915072F931C8A5975 /* HowBig */,
+				E9A68CE086DCCDF3C88B19F2 /* Tests */,
+				38D7DDBBC6F3A40F22CD8EBF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E9A68CE086DCCDF3C88B19F2 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				E86D329F4CF7D20EBE60B278 /* HowBigTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AEA1A054A3E3DE486E09B932 /* HowBig */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5A7B28A2A1C1C52C3EA9994 /* Build configuration list for PBXNativeTarget "HowBig" */;
+			buildPhases = (
+				E3F2A2367ECEE42DDF9CDADF /* Sources */,
+				2E0C96E752227E9AF3322CF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HowBig;
+			packageProductDependencies = (
+			);
+			productName = HowBig;
+			productReference = E2D03AF0FA1B81BFC989B1E4 /* HowBig.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EB6322EC5397412672D39347 /* HowBigTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 26CA41914D832F74E5348C2F /* Build configuration list for PBXNativeTarget "HowBigTests" */;
+			buildPhases = (
+				6CA76628A128C6107EF883A9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HowBigTests;
+			packageProductDependencies = (
+			);
+			productName = HowBigTests;
+			productReference = D75647CF3FA5F73D1D226B24 /* HowBigTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ED7614DD9D5D793ABD534F6C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					AEA1A054A3E3DE486E09B932 = {
+						ProvisioningStyle = Manual;
+					};
+					EB6322EC5397412672D39347 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 852A9EEA127E80064A71E3F1 /* Build configuration list for PBXProject "HowBig" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CC06C3459B0E3DA4235E4023;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 38D7DDBBC6F3A40F22CD8EBF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AEA1A054A3E3DE486E09B932 /* HowBig */,
+				EB6322EC5397412672D39347 /* HowBigTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2E0C96E752227E9AF3322CF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1A6938CF41541EE60ACCA37 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6CA76628A128C6107EF883A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C402A31CB75CF007E86B3DA /* FinderFavorites.swift in Sources */,
+				58A0B857586BB22FCEE1EC9A /* FinderReader.swift in Sources */,
+				91F7CE7E31D8C494D251A344 /* FolderSizeCache.swift in Sources */,
+				623590BB01B19923C007E83E /* FolderSizes.swift in Sources */,
+				0823CDBF42B1B6CA13254C41 /* HowBigTests.swift in Sources */,
+				4AD820F59F9FF5271AC68CD7 /* Overlay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3F2A2367ECEE42DDF9CDADF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2AA8F046B99A7226F38C7E7 /* FinderController.swift in Sources */,
+				11C141E0A2A0B22C3A275CD8 /* FinderFavorites.swift in Sources */,
+				9A17EA0666B476E628D81662 /* FinderReader.swift in Sources */,
+				B2EDCB2B73BBEFB4F9A5DFE1 /* FolderSizeCache.swift in Sources */,
+				61C2CB3F71A42B657ED4ADB0 /* FolderSizes.swift in Sources */,
+				A54789B614F8046FBD7068B4 /* HowBig.swift in Sources */,
+				E3B5E6D839E1B47CBD1876C5 /* Overlay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0A673CB635D7D0ED11B5ED73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = HowBig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.howbig.FinderSizes;
+				PRODUCT_NAME = "How Big";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		2C9759063A896144C622E8E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		696327A340F18E03CCADE01E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HowBig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.howbig.FinderSizesTests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		B08FE446A934430BAB1014FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E1D5D6B37066C234D5ECC194 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HowBig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.howbig.FinderSizesTests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		E76FEE417CAEA8819B07BB2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = HowBig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.howbig.FinderSizes;
+				PRODUCT_NAME = "How Big";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		26CA41914D832F74E5348C2F /* Build configuration list for PBXNativeTarget "HowBigTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1D5D6B37066C234D5ECC194 /* Debug */,
+				696327A340F18E03CCADE01E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		852A9EEA127E80064A71E3F1 /* Build configuration list for PBXProject "HowBig" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B08FE446A934430BAB1014FA /* Debug */,
+				2C9759063A896144C622E8E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A5A7B28A2A1C1C52C3EA9994 /* Build configuration list for PBXNativeTarget "HowBig" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E76FEE417CAEA8819B07BB2C /* Debug */,
+				0A673CB635D7D0ED11B5ED73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ED7614DD9D5D793ABD534F6C /* Project object */;
+}
