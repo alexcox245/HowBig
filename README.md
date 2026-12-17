@@ -5,7 +5,7 @@ How Big is a macOS menu bar app that shows grey, right-aligned folder sizes in F
 ## Use How Big
 
 1. Build and open **How Big.app** using the instructions below.
-2. Choose **Enable Accessibility…**. In **System Settings → Privacy & Security → Accessibility**, turn on **How Big**.
+2. Choose **Accessibility Permission Required…** from the menu bar if it appears. In **System Settings → Privacy & Security → Accessibility**, turn on **How Big**. If How Big already appears enabled after an update, remove the old entry and add the copy you just opened.
 3. Open a folder in Finder and press **⌘3** for Column View. Sizes also appear beside visible Favorites in other views. Widen a column or the sidebar if a name leaves too little room for a size.
 4. Use the folder icon in the menu bar to pause, refresh, or quit.
 
@@ -41,3 +41,5 @@ xcodebuild test -project HowBig.xcodeproj -scheme HowBig -destination 'platform=
 ```
 
 The Xcode project is checked in. If you edit `project.yml` or add source files, regenerate it with `xcodegen generate`.
+
+Local builds are ad hoc signed by default. For updates you distribute, sign with the same Developer ID Application identity and bundle identifier as the previous release so macOS can recognize its Accessibility grant.

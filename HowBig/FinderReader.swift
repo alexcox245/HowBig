@@ -67,13 +67,23 @@ enum AX {
 
 // Used on one serial queue so Accessibility calls never block the app's menus.
 enum FinderReader {
+    private static func finderWindow(in app: AXUIElement) -> AXUIElement? {
+        // Quick Look can own keyboard focus while the main Finder window stays visible.
+        for attribute in ["AXFocusedWindow", "AXMainWindow"] {
+            guard let window = AX.element(app, attribute),
+                  AX.string(window, "AXSubrole") == "AXStandardWindow",
+                  AX.string(window, "AXIdentifier").map({ $0 == "FinderWindow" }) != false
+            else { continue }
+            return window
+        }
+        return nil
+    }
+
     static func read(pid: pid_t, isCancelled: () -> Bool) -> FinderSnapshot? {
         let app = AXUIElementCreateApplication(pid)
         AXUIElementSetMessagingTimeout(app, 0.25)
         guard !isCancelled(),
-              let window = AX.element(app, "AXFocusedWindow") ?? AX.element(app, "AXMainWindow"),
-              AX.string(window, "AXSubrole") == "AXStandardWindow",
-              AX.string(window, "AXIdentifier").map({ $0 == "FinderWindow" }) != false,
+              let window = finderWindow(in: app),
               let windowFrame = AX.frame(window),
               let windowNumber = windowNumber(pid: pid, frame: windowFrame) else { return nil }
 

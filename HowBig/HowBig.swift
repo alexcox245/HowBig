@@ -27,30 +27,34 @@ final class HowBig: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
         let menu = NSMenu(title: "How Big")
         menu.delegate = self
-        permissionItem = addItem("Enable Accessibility…", action: #selector(enableAccessibility), to: menu)
+        permissionItem = addItem("Accessibility Permission Required…", action: #selector(showPermissionHelp), to: menu)
         pauseItem = addItem("Pause Folder Sizes", action: #selector(togglePause), to: menu)
         _ = addItem("Refresh Folder Sizes", action: #selector(refresh), to: menu)
         menu.addItem(.separator())
         _ = addItem("Quit How Big", action: #selector(quit), to: menu)
         statusItem.menu = menu
+        updatePermissionStatus()
         controller.updateFocus()
 
-        if !AXIsProcessTrusted(), !UserDefaults.standard.bool(forKey: "didShowWelcome") {
-            UserDefaults.standard.set(true, forKey: "didShowWelcome")
-            DispatchQueue.main.async { [weak self] in self?.showWelcome() }
+        // A previous build may have been granted access with a different signature.
+        let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? ""
+        let permissionHelpKey = "lastVersionShownAccessibilityHelp"
+        if !AXIsProcessTrusted(), UserDefaults.standard.string(forKey: permissionHelpKey) != version {
+            UserDefaults.standard.set(version, forKey: permissionHelpKey)
+            DispatchQueue.main.async { [weak self] in self?.showPermissionHelp() }
         }
     }
 
     func menuWillOpen(_ menu: NSMenu) {
-        let trusted = AXIsProcessTrusted()
-        permissionItem.isHidden = trusted
+        updatePermissionStatus()
         pauseItem.title = controller.paused ? "Resume Folder Sizes" : "Pause Folder Sizes"
         controller.updateFocus()
     }
 
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        updatePermissionStatus()
         controller.updateFocus()
-        if !AXIsProcessTrusted() { showWelcome() }
+        if !AXIsProcessTrusted() { showPermissionHelp() }
         return false
     }
 
@@ -63,11 +67,18 @@ final class HowBig: NSObject, NSApplicationDelegate, NSMenuDelegate {
         return item
     }
 
-    private func showWelcome() {
+    private func updatePermissionStatus() {
+        let trusted = AXIsProcessTrusted()
+        permissionItem.isHidden = trusted
+        statusItem.button?.toolTip = trusted ? "How Big · Finder folder sizes" : "How Big · Accessibility permission required"
+    }
+
+    @objc private func showPermissionHelp() {
+        guard !AXIsProcessTrusted() else { return }
         let alert = NSAlert()
-        alert.messageText = "Show folder sizes in Finder"
-        alert.informativeText = "How Big uses Accessibility to find visible folders in Finder’s Column View and Favorites sidebar. It saves sizes locally and updates them while Finder is in front."
-        alert.addButton(withTitle: "Enable Accessibility…")
+        alert.messageText = "Allow this copy of How Big to read Finder"
+        alert.informativeText = "Turn on How Big under Accessibility in System Settings. If it already appears enabled, remove the old entry and add this copy of How Big again."
+        alert.addButton(withTitle: "Open Accessibility Settings")
         alert.addButton(withTitle: "Later")
         NSApp.activate()
         if alert.runModal() == .alertFirstButtonReturn { enableAccessibility() }
