@@ -2,9 +2,15 @@
 
 How Big is a macOS menu bar app that shows grey, right-aligned folder sizes in Finder’s Column View and Favorites sidebar.
 
+Download the notarized build for Apple silicon or Intel Macs running macOS 14 or later. [Download How Big 1.1](https://ludicrousdesigns.com/howbig/HowBig-1.1-macOS.zip) · [How Big website](https://ludicrousdesigns.com/howbig/)
+
+- See folder sizes next to their names in Finder’s Column View and Favorites sidebar.
+- Revisit a folder to see its saved size right away. How Big refreshes visible folders in the background while Finder is active.
+- Pause or refresh sizes from the menu bar.
+
 ## Use How Big
 
-1. Build and open **How Big.app** using the instructions below.
+1. Unzip the download, drag **How Big.app** into Applications, and open it. You can also [build it from source](#build).
 2. Choose **Accessibility Permission Required…** from the menu bar if it appears. In **System Settings → Privacy & Security → Accessibility**, turn on **How Big**. If How Big already appears enabled after an update, remove the old entry and add the copy you just opened.
 3. Open a folder in Finder and press **⌘3** for Column View. Sizes also appear beside visible Favorites in other views. Widen a column or the sidebar if a name leaves too little room for a size.
 4. Use the folder icon in the menu bar to pause, refresh, or quit.
@@ -43,3 +49,7 @@ xcodebuild test -project HowBig.xcodeproj -scheme HowBig -destination 'platform=
 The Xcode project is checked in. If you edit `project.yml` or add source files, regenerate it with `xcodegen generate`.
 
 Local builds are ad hoc signed by default. For updates you distribute, sign with the same Developer ID Application identity and bundle identifier as the previous release so macOS can recognize its Accessibility grant.
+
+## License
+
+How Big’s source is released under the [MIT License](LICENSE).
